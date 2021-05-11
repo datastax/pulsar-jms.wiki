@@ -21,3 +21,11 @@ Stage the release to Maven Central (OSSRH) repository:
 
 - this command MUST be executed right after "release:prepare", on the same directory, because it uses temporary files created but the previous command 
 - you will be prompted for your GPG password
+
+Finalize the release:
+- Login to https://oss.sonatype.org/
+- Look for the repository (staging repositories)
+- "Close" the repository
+- Inspect the contents of the repository
+- Inspect the results of the validation
+- "Release" the repository
