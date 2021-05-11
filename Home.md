@@ -12,7 +12,12 @@ In order to cut a release please follow these guidelines:
 Commands:
 
 Create a signed tag and update project version:
+
 `mvn release:prepare -DautoVersionSubmodules -Darguments=-DskipTests`
 
 Stage the release to Maven Central (OSSRH) repository:
+
 `mvn release:perform -DreleaseProfiles=release -Darguments=-DskipTests`
+
+- this command MUST be executed right after "release:prepare", on the same directory, because it uses temporary files created but the previous command 
+- you will be prompted for your GPG password
