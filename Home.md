@@ -24,7 +24,7 @@ Stage the release to Maven Central (OSSRH) repository:
 
 Finalize the release:
 - Login to https://central.sonatype.com/publishing
-- Look for the deployment (staging repositories)
+- Look for the deployment (in the "Publish" section)
 - conform the list of the artifacts matches the expectations 
 - once deployment is in "validated" state it is safe to publish
 - Click "Publish"
